@@ -1,5 +1,8 @@
-## Hi there 👋
+## Hi there, I am Julia 👋
 
+I am ECM system developer.
+
+- 🌱 I’m currently learning python and pandas. 
 <!--
 **meremjaninays/meremjaninays** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
